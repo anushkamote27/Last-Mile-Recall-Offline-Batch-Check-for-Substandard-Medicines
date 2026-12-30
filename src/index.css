@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --color-page: #F7F9FC;
+  --color-card: #FFFFFF;
+  --color-primary: #0F766E;
+  --color-primary-hover: #0D5F59;
+  --color-primary-light: #CCFBF1;
+  --color-primary-soft: #F0FDFA;
+  --color-accent: #3B82F6;
+  --color-accent-light: #DBEAFE;
+  --color-ink: #1E293B;
+  --color-ink-muted: #64748B;
+  --color-border-subtle: #E2E8F0;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  font-family: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  background-color: #F7F9FC;
+  color: #1E293B;
+  overflow-x: hidden;
+}
+
+/* Focus visibility for keyboard accessibility */
+:focus-visible {
+  outline: 2px solid #0F766E;
+  outline-offset: 2px;
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* Safe-area padding for mobile bottom nav */
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

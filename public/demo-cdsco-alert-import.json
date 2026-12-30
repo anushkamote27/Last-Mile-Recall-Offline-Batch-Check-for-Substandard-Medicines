@@ -1,0 +1,29 @@
+{
+  "source": "CDSCO Monthly NSQ Alert List — Import File (DEMO DATA)",
+  "issuedDate": "2026-12-30",
+  "isDemo": true,
+  "alerts": [
+    {
+      "alertCode": "CDSCO-NSQ-2026-1201",
+      "medicineName": "MetfoCare 500",
+      "composition": "Metformin Hydrochloride IP 500 mg",
+      "manufacturer": "Sahyadri LifeSciences Pvt. Ltd.",
+      "batchNumber": "MTF-2607C",
+      "gtin": "08901234560061",
+      "category": "NSQ",
+      "reason": "Assay below prescribed pharmacopoeial limit (DEMO DATA — simulated recall test).",
+      "issuedDate": "2026-12-30"
+    },
+    {
+      "alertCode": "CDSCO-RCL-2026-1202",
+      "medicineName": "PantoRelief 40",
+      "composition": "Pantoprazole Sodium IP 40 mg",
+      "manufacturer": "Sahyadri LifeSciences Pvt. Ltd.",
+      "batchNumber": "PNT-2605A",
+      "gtin": "08901234560023",
+      "category": "RECALL",
+      "reason": "Dissolution test failure reported in random state sampling (DEMO DATA — simulated recall test).",
+      "issuedDate": "2026-12-29"
+    }
+  ]
+}
